@@ -1,0 +1,26 @@
+[
+    {
+        "kode": "PSN-0001",
+        "waktu": "2026-12-22 17:54:27",
+        "nama": "mukri",
+        "whatsapp": "08888888888",
+        "kode_produk": "P04",
+        "nama_produk": "Batik Tulis Parang",
+        "jumlah": 1,
+        "harga_satuan": 350000,
+        "total": 350000,
+        "catatan": ""
+    },
+    {
+        "kode": "PSN-0002",
+        "waktu": "2026-12-22 17:55:43",
+        "nama": "agus",
+        "whatsapp": "081111111111",
+        "kode_produk": "P06",
+        "nama_produk": "Serabi <Notosuman>",
+        "jumlah": 1,
+        "harga_satuan": 30000,
+        "total": 30000,
+        "catatan": ""
+    }
+]
