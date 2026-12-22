@@ -1,0 +1,228 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+.kepala {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.kepala h1 {
+    font-size: 1.25rem;
+}
+
+.menu a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 16px;
+    font-weight: 500;
+}
+
+.menu a:hover,
+.menu a.aktif {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.wadah {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+.wadah.sempit {
+    max-width: 600px;
+}
+
+.cari {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.cari input[type="search"],
+.cari select {
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.cari input[type="search"] {
+    flex: 1;
+    min-width: 200px;
+}
+
+.cari button,
+.tombol {
+    display: inline-block;
+    background-color: #1e293b;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.cari button:hover,
+.tombol:hover {
+    background-color: #334155;
+}
+
+.info {
+    font-size: 0.9rem;
+    color: #475569;
+    margin-bottom: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.kartu {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.kartu h2 {
+    font-size: 1.1rem;
+    margin: 8px 0 4px;
+}
+
+.kartu .kategori {
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.kartu .harga {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #b45309;
+    margin: 8px 0 12px;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.badge-tersedia {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.badge-menipis {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.badge-habis {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.kosong {
+    color: #64748b;
+    margin: 12px 0;
+}
+
+.grup-form {
+    margin-bottom: 14px;
+}
+
+.grup-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+}
+
+.grup-form input,
+.grup-form select,
+.grup-form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.error {
+    color: #dc2626;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+.tabel {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    margin-top: 12px;
+}
+
+.tabel th,
+.tabel td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.tabel th {
+    background-color: #f1f5f9;
+    font-weight: 600;
+}
+
+.kaki {
+    text-align: center;
+    padding: 24px 16px;
+    color: #64748b;
+    font-size: 0.85rem;
+    margin-top: 32px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* P10: tautan nama produk & halaman detail */
+.kartu h2 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.kartu h2 a:hover {
+    color: #d9822b;
+}
+
+.detail p {
+    margin-bottom: 8px;
+}
+
+.detail .tombol {
+    margin-right: 12px;
+}
